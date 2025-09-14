@@ -1,0 +1,24 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<!--    <bean id="dev" class="org.example.Dev">-->
+<!--&lt;!&ndash;        <property name="age" value="20"/>&ndash;&gt;-->
+<!--&lt;!&ndash;        <constructor-arg value="25"/>&ndash;&gt;-->
+<!--&lt;!&ndash;        <property name="laptop" ref="lap" />&ndash;&gt;-->
+<!--&lt;!&ndash;        <constructor-arg ref="lap"/>&ndash;&gt;-->
+<!--        -->
+<!--    </bean>-->
+    <!--In Autowired, property name and obj name should same to connect automatically-->
+    <bean id="dev" class="org.example.Dev" autowire="byName">
+<!--        <property name="comp" ref="des"/>-->
+    </bean>
+    <bean id="lap" class="org.example.Laptop">
+    </bean>
+    <bean id="des" class="org.example.Desktop">
+    </bean>
+<!--    <bean id="dev" class="org.example.Dev" autowire="byType"/>-->
+<!--    <bean id="comp" class="org.example.Desktop" primary="true"/>-->
+<!--    <bean id="comp1" class="org.example.Laptop"/>-->
+</beans>

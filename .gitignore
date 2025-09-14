@@ -1,0 +1,28 @@
+# === Build output directories ===
+**/target/
+**/build/
+**/out/
+
+# === IDE files ===
+.idea/
+.vscode/
+*.iml
+
+# === Logs and temp files ===
+*.log
+*.tmp
+*.swp
+
+# === OS specific files ===
+.DS_Store
+Thumbs.db
+
+# === Dependency files (generated) ===
+**/.classpath
+**/.project
+**/.settings/
+**/.factorypath
+
+# === Maven/Gradle wrapper logs ===
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
